@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-3iyny9.bokupaybymobile.com/sitemap.xml
